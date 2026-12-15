@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>ASTRA IOS</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.astra.old.ios</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>ASTRA IOS</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>3105 Patch Package</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.yangjiii.3105.patch-package</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.yangjiii.3105.patch-import</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>threeoneosfive</string>
+			</array>
+		</dict>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>3105 Patch Package</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.yangjiii.3105.patch-package</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>3105</string>
+				</array>
+				<key>public.mime-type</key>
+				<string>application/x-3105-patch</string>
+			</dict>
+		</dict>
+	</array>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>AppReleaseDisplayVersion</key>
+	<string>ASTRA OLD EDITION</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>3105 needs access to photos for wallpaper customization.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>3105 needs access to documents.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>MinimumOSVersion</key>
+	<string>16.0</string>
+	<key>LicenseServerURL</key>
+	<string>https://ath-license-bot.failrased.workers.dev</string>
+	<key>M3SBPackageID</key>
+	<integer>130</integer>
+	<key>M3SBPackageName</key>
+	<string>ATH IPA</string>
+	<key>M3SBSignatureVersion</key>
+	<integer>3</integer>
+	<key>M3SBSDKVersion</key>
+	<string>1.1.0</string>
+	<key>M3SBAPIServerURL</key>
+	<string>https://api.m3sbcheats.com</string>
+	<key>M3SBAPIPackageID</key>
+	<integer>215</integer>
+	<key>M3SBAPIPackageName</key>
+	<string>ASTRA IOS</string>
+	<key>M3SBAPIPackageToken</key>
+	<string>02adb29556e729880e4ee9d2b2c343303362c45587789066816e355b1bec</string>
+	<key>M3SBAPIHMACSecret</key>
+	<string>686640f1153a82a30a80d200df0e195764ca58a11b7f2059566e1981e4551b00</string>
+	<key>M3SBAPISignatureVersion</key>
+	<integer>3</integer>
+	<key>M3SBAPIResponseSignatureVersion</key>
+	<integer>4</integer>
+	<key>M3SBAPIResponseKeyID</key>
+	<string>rs1</string>
+	<key>M3SBAPIResponsePublicKey</key>
+	<string>cG9ZnwV1veHFvE-0DilDILO6EHGgH0NS1J-bT3KO9rA</string>
+</dict>
+</plist>
